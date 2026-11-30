@@ -4,36 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#000000">
-<title>SNELIPE | Skincare, clothing and everyday essentials</title>
-<meta name="description" content="SNELIPE: skincare today, hoodies, clothing, jewellery and more to follow. Order on WhatsApp. Wholesale enquiries welcome.">
+<title>SNELIPE | Skincare, order on WhatsApp</title>
+<meta name="description" content="SNELIPE skincare. Order on WhatsApp. Wholesale enquiries welcome.">
 <link rel="canonical" href="https://snelipe.com/">
 <link rel="icon" href="favicon.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SNELIPE">
-<meta property="og:description" content="Skincare, clothing and everyday essentials. Order on WhatsApp.">
+<meta property="og:description" content="Skincare. Order on WhatsApp.">
 <meta property="og:url" content="https://snelipe.com/">
 <meta property="og:image" content="https://snelipe.com/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="#top" aria-label="SNELIPE home"><img src="logo.png" alt="SNELIPE" width="700" height="103"></a>
   <nav aria-label="Main">
-    <a href="#shop">Shop</a><a href="#wholesale">Wholesale</a><a href="#order">How to order</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#shop">Shop</a><a href="b2b.html">B2B</a><a href="#order">How to order</a><a href="#about">About</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn btn-light btn-sm" data-wa="Hi SNELIPE, I have a question." href="https://wa.me/8801575833801" target="_blank" rel="noopener">WhatsApp</a>
 </header>
 
 <main id="main">
 <section class="hero" id="top">
-  <h1>Everyday<br>essentials.</h1>
+  <h1>Skincare<br>essentials.</h1>
   <div class="hero-row">
-    <p>Skincare is first. Hoodies, clothing, jewellery and more are on the way. Message us on WhatsApp to order.</p>
+    <p>Choose your skincare and order on WhatsApp. We confirm price and delivery with you.</p>
     <div class="actions">
       <a class="btn btn-light" data-wa="Hi SNELIPE, I want to place an order." href="https://wa.me/8801575833801" target="_blank" rel="noopener">Order on WhatsApp</a>
       <a class="btn btn-ghost" href="#wholesale">Wholesale enquiry</a>
@@ -41,21 +41,11 @@
   </div>
 </section>
 
-<section class="band" aria-label="Categories">
-  <div class="wrap">
-    <h2>Categories</h2>
-    <ul class="cats">
-      <li><a href="#shop"><b>Skincare</b><span>Daily care essentials</span><em class="live">Available now</em></a></li>
-      <li><div><b>Hoodies &amp; clothing</b><span>Streetwear basics</span><em>Coming soon</em></div></li>
-      <li><div><b>Jewellery</b><span>Everyday pieces</span><em>Coming soon</em></div></li>
-      <li><div><b>More categories</b><span>We are adding new ranges</span><em>In planning</em></div></li>
-    </ul>
-  </div>
-</section>
-
 <section class="light" id="shop">
   <div class="wrap">
-    <div class="head"><h2>Shop skincare</h2><p>Tap Order on WhatsApp on any product. Your message opens with the product name ready to send.</p></div>
+    <div class="head"><h2>Shop skincare</h2><p>All products with size and price. Tap Order on WhatsApp and your message opens with the product ready to send.</p></div>
+    <div class="filters" id="filters"></div>
+    <div class="filters" id="filters" aria-label="Filter products"></div>
     <div class="grid" id="product-grid"></div>
     <div class="empty" id="empty">
       <h3>First skincare products are being added</h3>
@@ -68,13 +58,16 @@
 <section class="dark" id="wholesale">
   <div class="wrap split">
     <div>
-      <h2>Wholesale and B2B</h2>
-      <p>Buying in bulk or want to resell SNELIPE products? Send us the products you are interested in and the quantity. We will reply with wholesale pricing and terms.</p>
-      <a class="btn btn-light" data-wa="Hi SNELIPE, I am interested in wholesale. Business name: ____ Products: ____ Quantity: ____" href="https://wa.me/8801575833801" target="_blank" rel="noopener">Send a wholesale enquiry</a>
+      <h2>B2B for shops</h2>
+      <p>Own a shop in Bangladesh? Stock SNELIPE products in your store. Minimum order is <span class="js-min">15</span> pieces per product.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="b2b.html">B2B details</a>
+        <a class="btn btn-ghost" data-wa="Hi SNELIPE, I own a shop and want to order wholesale (B2B)." href="https://wa.me/8801575833801" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
     </div>
     <ul class="plain">
-      <li>Bulk orders for shops and resellers</li>
-      <li>Custom requests and repeat orders</li>
+      <li>Minimum <span class="js-min">15</span> pieces per product</li>
+      <li>For shops across Bangladesh</li>
       <li>Direct reply from the SNELIPE team</li>
     </ul>
   </div>
@@ -93,9 +86,9 @@
 
 <section class="dark" id="about">
   <div class="wrap split">
-    <h2>One brand.<br>Many categories.</h2>
+    <h2>Skincare,<br>kept simple.</h2>
     <div>
-      <p>SNELIPE starts with skincare and is growing into clothing, hoodies, jewellery and more. One brand for the things you use every day, kept simple and easy to order.</p>
+      <p>SNELIPE is a skincare shop. Pick your products, message us on WhatsApp, and we confirm everything with you.</p>
     </div>
   </div>
 </section>
@@ -121,6 +114,6 @@
 </footer>
 
 <a class="wa-float" data-wa="Hi SNELIPE," href="https://wa.me/8801575833801" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
-<script src="script.js"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
